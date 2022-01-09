@@ -1,1 +1,2 @@
-Welcome to the gitproj wiki!
+# Welcome to the gitproj wiki!
+[How to install](How-to-setup)
